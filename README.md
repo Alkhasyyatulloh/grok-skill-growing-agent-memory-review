@@ -1,5 +1,10 @@
 # Growing Agent Memory Review Skill for Grok
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![Animated demo](demo.gif)
+
+
 A growing agent memory review skill for Grok that reviews and prunes an agent's growing memory so it improves without hoarding stale facts.
 
 This growing agent memory review is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable growing agent memory review workflow instead of improvising each time.
